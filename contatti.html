@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#713829">
+  <meta name="description" content="Contatta CALIX Catering Bar per parlare del tuo prossimo evento.">
+  <title>Contatti - CALIX CATERING BAR</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="index.html" aria-label="CALIX Catering Bar, vai alla Home">
+      <span class="brand-mark" aria-hidden="true">C</span>
+      <span class="brand-name">CALIX<small>CATERING BAR</small></span>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-navigation">
+      <span class="menu-icon" aria-hidden="true"></span>
+      <span class="menu-label">Menu</span>
+    </button>
+    <nav class="site-navigation" id="site-navigation" aria-label="Navigazione principale">
+      <a class="nav-link" href="index.html"><span>01</span> Home</a>
+      <a class="nav-link" href="servizi.html"><span>02</span> Servizi</a>
+      <a class="nav-link" href="chi-siamo.html"><span>03</span> Chi siamo</a>
+      <a class="nav-link" href="eventi.html"><span>04</span> Eventi</a>
+      <a class="nav-link active" href="contatti.html" aria-current="page"><span>05</span> Contatti</a>
+    </nav>
+    <a class="sidebar-contact" href="contatti.html">Parliamo del tuo evento <span aria-hidden="true">↗</span></a>
+    <p class="sidebar-note">Cocktail · Spirits · Beverage</p>
+  </aside>
+
+  <main class="site-content inner-page">
+    <header class="page-hero">
+      <p class="eyebrow">Il prossimo brindisi</p>
+      <h1>Cominciamo<br>a organizzarlo.</h1>
+      <p>Hai una data, una location o solo un'idea? Raccontacela: il primo passo è parlarne insieme.</p>
+    </header>
+
+    <section class="contact-section contact-page-section" aria-labelledby="contact-title">
+      <div>
+        <p class="eyebrow">Un primo contatto</p>
+        <h2 id="contact-title">Raccontaci<br>la tua idea.</h2>
+      </div>
+      <div class="contact-copy">
+        <p>Condividi con noi i dettagli che hai già in mente. Ti aiuteranno a preparare una proposta in linea con l'occasione e con i tuoi ospiti.</p>
+        <div class="contact-details">
+          <p><span>Email</span> Da inserire</p>
+          <p><span>Instagram</span> Da inserire</p>
+          <p><span>Partita IVA</span> Da inserire</p>
+        </div>
+        <button class="button primary contact-open" type="button" data-contact-open>Apri il modulo <span aria-hidden="true">↗</span></button>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <span>© CALIX CATERING BAR</span>
+      <a href="index.html">Torna alla Home</a>
+    </footer>
+  </main>
+
+  <dialog class="contact-dialog" aria-labelledby="contact-dialog-title">
+    <div class="dialog-header">
+      <div>
+        <p class="eyebrow">Un primo contatto</p>
+        <h2 id="contact-dialog-title">Raccontaci il tuo evento.</h2>
+      </div>
+      <button class="dialog-close" type="button" aria-label="Chiudi il modulo">×</button>
+    </div>
+    <p class="dialog-note">Compila il modulo per preparare il primo contatto. L'invio sarà attivato quando saranno configurati l'indirizzo email o il servizio di ricezione.</p>
+    <form class="contact-form">
+      <label>
+        Nome e cognome
+        <input name="name" autocomplete="name" required>
+      </label>
+      <div class="form-row">
+        <label>
+          La tua email
+          <input type="email" name="email" autocomplete="email" required>
+        </label>
+        <label>
+          Telefono <span class="optional">(facoltativo)</span>
+          <input type="tel" name="phone" autocomplete="tel">
+        </label>
+      </div>
+      <div class="form-row">
+        <label>
+          Tipo di evento
+          <select name="event">
+            <option value="">Seleziona</option>
+            <option>Matrimonio o ricevimento</option>
+            <option>Festa privata</option>
+            <option>Evento aziendale</option>
+            <option>Altro</option>
+          </select>
+        </label>
+        <label>
+          Data indicativa <span class="optional">(facoltativa)</span>
+          <input type="date" name="date">
+        </label>
+      </div>
+      <label>
+        Raccontaci la tua idea
+        <textarea name="message" rows="4" required></textarea>
+      </label>
+      <button class="button primary form-submit" type="submit">Invia richiesta <span aria-hidden="true">↗</span></button>
+      <p class="form-status" role="status" aria-live="polite"></p>
+    </form>
+  </dialog>
+
+</body>
+</html>

@@ -3,46 +3,115 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#9d4d38">
-  <title>CALIX CATERING BAR - Benvenuto</title>
+  <meta name="theme-color" content="#713829">
+  <meta name="description" content="CALIX Catering Bar: cocktail, spirits e beverage per rendere speciale ogni evento.">
+  <title>CALIX CATERING BAR - Benvenuti</title>
   <link rel="stylesheet" href="css/style.css">
   <script src="js/main.js" defer></script>
 </head>
 <body>
-  <main class="page">
-    <section class="visual" aria-label="Cocktail al bar">
-      <div class="caption">
-        <h2>Un brindisi<br>all'evento.</h2>
-        <p>Cocktail · Spirits · Beverage</p>
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="index.html" aria-label="CALIX Catering Bar, vai alla Home">
+      <span class="brand-mark" aria-hidden="true">C</span>
+      <span class="brand-name">CALIX<small>CATERING BAR</small></span>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-navigation">
+      <span class="menu-icon" aria-hidden="true"></span>
+      <span class="menu-label">Menu</span>
+    </button>
+    <nav class="site-navigation" id="site-navigation" aria-label="Navigazione principale">
+      <a class="nav-link active" href="index.html" aria-current="page"><span>01</span> Home</a>
+      <a class="nav-link" href="servizi.html"><span>02</span> Servizi</a>
+      <a class="nav-link" href="chi-siamo.html"><span>03</span> Chi siamo</a>
+      <a class="nav-link" href="eventi.html"><span>04</span> Eventi</a>
+      <a class="nav-link" href="contatti.html"><span>05</span> Contatti</a>
+    </nav>
+    <a class="sidebar-contact" href="contatti.html">Parliamo del tuo evento <span aria-hidden="true">↗</span></a>
+    <p class="sidebar-note">Cocktail · Spirits · Beverage</p>
+  </aside>
+
+  <main class="site-content">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-carousel" aria-label="Galleria CALIX" aria-roledescription="carosello">
+        <div class="hero-slide is-active" role="group" aria-roledescription="diapositiva" aria-label="1 di 3">
+          <img src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&w=1800&q=85" alt="Cocktail colorati pronti per un evento">
+        </div>
+        <div class="hero-slide" role="group" aria-roledescription="diapositiva" aria-label="2 di 3" hidden>
+          <img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&w=1800&q=85" alt="Bancone di un bar allestito per gli ospiti">
+        </div>
+        <div class="hero-slide" role="group" aria-roledescription="diapositiva" aria-label="3 di 3" hidden>
+          <img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=1800&q=85" alt="Allestimento elegante per una celebrazione">
+        </div>
+      </div>
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow">Il bar, dove vuoi tu</p>
+        <h1 id="hero-title">Un brindisi<br>all'evento.</h1>
+        <p class="hero-copy">Portiamo cocktail, cura e atmosfera nel cuore dei tuoi momenti speciali.</p>
+        <a class="button primary" href="servizi.html">Scopri CALIX <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="carousel-controls" role="group" aria-label="Controlli carosello">
+        <button class="carousel-arrow" type="button" data-carousel-direction="-1" aria-label="Immagine precedente">←</button>
+        <div class="carousel-dots" role="group" aria-label="Scegli un'immagine">
+          <button class="carousel-dot is-active" type="button" aria-label="Mostra immagine 1" aria-current="true"></button>
+          <button class="carousel-dot" type="button" aria-label="Mostra immagine 2"></button>
+          <button class="carousel-dot" type="button" aria-label="Mostra immagine 3"></button>
+        </div>
+        <button class="carousel-arrow" type="button" data-carousel-direction="1" aria-label="Immagine successiva">→</button>
+        <button class="carousel-pause" type="button" aria-label="Metti in pausa il carosello">Pausa</button>
       </div>
     </section>
 
-    <section class="content">
-      <header class="brand">
-        <span class="brand-mark" aria-hidden="true">C</span>
-        <span class="brand-name">CALIX<small>CATERING BAR</small></span>
-      </header>
+    <section class="content-section services-section home-preview" aria-labelledby="services-title">
+      <div class="section-heading">
+        <p class="eyebrow">Le nostre formule</p>
+        <h2 id="services-title">Il bar, pensato<br>intorno al tuo evento.</h2>
+        <p class="section-intro">Open bar Standard o Premium, formula a consumo e dettagli su misura: troviamo insieme la soluzione giusta.</p>
+      </div>
+      <div class="service-grid">
+        <article class="service-card">
+          <span class="card-number">01</span>
+          <h3>Open bar Standard</h3>
+          <p>Una proposta di cocktail classici e bevande, concordata con te.</p>
+        </article>
+        <article class="service-card">
+          <span class="card-number">02</span>
+          <h3>Open bar Premium</h3>
+          <p>Una selezione più ricercata di spirits e cocktail per la tua festa.</p>
+        </article>
+        <article class="service-card">
+          <span class="card-number">03</span>
+          <h3>Formula a consumo</h3>
+          <p>Una modalità flessibile, con le consumazioni conteggiate secondo accordi.</p>
+        </article>
+      </div>
+      <a class="text-link section-link" href="servizi.html">Scopri tutti i servizi <span aria-hidden="true">→</span></a>
+    </section>
 
-      <div>
-        <p class="eyebrow">Benvenuto nel gestionale</p>
-        <h1>Il tuo bar,<br>in ogni evento.</h1>
-        <p class="intro">
-          Cocktail, distillati e proposte analcoliche: organizza il servizio
-          beverage del tuo prossimo evento in un unico spazio.
-        </p>
-
-        <nav class="actions" aria-label="Azioni principali">
-          <a class="button primary" href="#inizia">
-            Inizia ora
-            <span class="arrow" aria-hidden="true">→</span>
-          </a>
-          <a class="button" href="#prenotazioni">
-            Eventi
-            <span class="arrow" aria-hidden="true">→</span>
-          </a>
-        </nav>
+    <section class="content-section about-section home-about" aria-labelledby="about-title">
+      <div class="about-image" role="img" aria-label="Un bar pronto ad accogliere gli ospiti"></div>
+      <div class="about-copy">
+        <p class="eyebrow">Piacere, CALIX</p>
+        <h2 id="about-title">Quattro ragazzi.<br>Un grande sogno.</h2>
+        <p>Una passione condivisa, un bancone e il desiderio di portare il piacere dello stare insieme in ogni festa.</p>
+        <a class="text-link" href="chi-siamo.html">La nostra storia <span aria-hidden="true">→</span></a>
       </div>
     </section>
+
+    <section class="event-section home-events" aria-labelledby="events-title">
+      <div class="event-intro">
+        <p class="eyebrow">Le occasioni</p>
+        <h2 id="events-title">Il tuo evento.<br>La nostra atmosfera.</h2>
+        <p>Matrimoni, feste private ed eventi aziendali: portiamo il bar dove vuoi festeggiare.</p>
+        <a class="button" href="eventi.html">Scopri gli eventi <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="home-event-image" role="img" aria-label="Atmosfera festosa durante un evento"></div>
+    </section>
+
+    <footer class="footer">
+      <span>© CALIX CATERING BAR</span>
+      <a href="contatti.html">Contatti</a>
+    </footer>
   </main>
 </body>
 </html>
