@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#713829">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Accedi - Velvet Gestionale</title>
+  <link rel="stylesheet" href="css/gestionale.css">
+  <script src="js/login.js" defer></script>
+</head>
+<body class="auth-page">
+  <main class="auth-card">
+    <a class="auth-brand" href="../index.html" aria-label="Velvet Catering Bar, vai alla Home">
+      <span class="brand-mark" aria-hidden="true">V</span>
+      <span class="brand-name">VELVET<small>CATERING BAR</small></span>
+    </a>
+    <p class="eyebrow">Area riservata</p>
+    <h1>Accedi al gestionale.</h1>
+    <p class="auth-intro">Accedi all'area riservata di Velvet Catering Bar.</p>
+
+    <form class="auth-form" data-login-form action="login.php" method="post">
+      <input type="hidden" name="csrf_token" value="">
+      <label for="username">Nome utente o email
+        <input id="username" name="username" type="text" autocomplete="username" required>
+      </label>
+      <label for="password">Password
+        <input id="password" name="password" type="password" autocomplete="current-password" required>
+      </label>
+      <button class="button primary form-submit" type="submit" disabled>Accedi <span aria-hidden="true">↗</span></button>
+      <p class="form-status" data-login-status role="status" aria-live="polite">Connessione al gestionale in corso…</p>
+    </form>
+
+    <p class="auth-demo-note">L'archivio gestionale demo viene salvato in questo browser. Configura l'accesso amministrativo sul server prima di pubblicare.</p>
+    <a class="auth-back-link" href="../index.html">← Torna al sito</a>
+  </main>
+</body>
+</html>

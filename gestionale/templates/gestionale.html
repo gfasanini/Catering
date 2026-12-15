@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#713829">
+  <meta name="robots" content="noindex, nofollow">
+  <title>{{PAGE_TITLE}} - Gestionale Velvet</title>
+  <link rel="stylesheet" href="css/gestionale.css">
+  {{GESTIONALE_SCRIPT}}
+</head>
+<body class="management-page">
+  <div class="management-layout" data-management>
+    <aside class="management-sidebar" id="management-sidebar">
+      <a class="management-brand" href="../index.html" aria-label="Velvet Catering Bar">
+        <span class="brand-mark" aria-hidden="true">V</span>
+        <span class="brand-name">VELVET<small>CATERING BAR</small></span>
+      </a>
+      <div class="sidebar-caption">GESTIONE AZIENDALE</div>
+      <nav class="management-nav" aria-label="Menu gestionale">
+        <a class="management-nav-link" href="gestionale.php" data-nav-view="dashboard"><span class="nav-glyph">01</span> Panoramica</a>
+        <div class="nav-group">
+          <p class="nav-group-title">Anagrafica</p>
+          <a class="management-nav-link" href="clienti.php" data-nav-view="clients"><span class="nav-glyph">02</span> Clienti</a>
+          <a class="management-nav-link" href="fornitori.php" data-nav-view="suppliers"><span class="nav-glyph">03</span> Fornitori</a>
+          <a class="management-nav-link" href="dipendenti.php" data-nav-view="employees"><span class="nav-glyph">04</span> Dipendenti e staff</a>
+        </div>
+        <div class="nav-group">
+          <p class="nav-group-title">Commerciale</p>
+          <a class="management-nav-link" href="eventi.php" data-nav-view="events"><span class="nav-glyph">05</span> Eventi e richieste</a>
+          <a class="management-nav-link" href="contratti.php" data-nav-view="contracts"><span class="nav-glyph">06</span> Contratti</a>
+          <div class="management-subnav">
+            <a class="management-nav-link nav-child" href="preventivi.php" data-nav-view="quotes"><span class="nav-glyph">07</span> Preventivi</a>
+          </div>
+        </div>
+        <div class="nav-group">
+          <p class="nav-group-title">Prodotti e logistica</p>
+          <a class="management-nav-link" href="prodotti.php" data-nav-view="products"><span class="nav-glyph">08</span> Prodotti</a>
+          <a class="management-nav-link" href="magazzino.php" data-nav-view="inventory"><span class="nav-glyph">09</span> Magazzino</a>
+          <a class="management-nav-link" href="ordini_fornitori.php" data-nav-view="purchases"><span class="nav-glyph">10</span> Ordini fornitori</a>
+          <a class="management-nav-link" href="attrezzature.php" data-nav-view="equipment"><span class="nav-glyph">11</span> Attrezzature</a>
+        </div>
+        <div class="nav-group">
+          <p class="nav-group-title">Amministrazione</p>
+          <a class="management-nav-link" href="fatturazione.php" data-nav-view="invoices"><span class="nav-glyph">12</span> Fatturazione</a>
+          <a class="management-nav-link" href="pagamenti.php" data-nav-view="payments"><span class="nav-glyph">13</span> Incassi e pagamenti</a>
+          <a class="management-nav-link" href="spese.php" data-nav-view="expenses"><span class="nav-glyph">14</span> Spese</a>
+          <a class="management-nav-link" href="contabilita.php" data-nav-view="accounting"><span class="nav-glyph">15</span> Contabilità e IVA</a>
+        </div>
+        <div class="nav-group">
+          <p class="nav-group-title">Organizzazione</p>
+          <a class="management-nav-link" href="agenda.php" data-nav-view="agenda"><span class="nav-glyph">16</span> Agenda</a>
+          <a class="management-nav-link" href="attivita.php" data-nav-view="tasks"><span class="nav-glyph">17</span> Attività</a>
+          <a class="management-nav-link" href="report.php" data-nav-view="reports"><span class="nav-glyph">18</span> Report</a>
+          <a class="management-nav-link" href="impostazioni.php" data-nav-view="settings"><span class="nav-glyph">19</span> Impostazioni e dati</a>
+        </div>
+      </nav>
+      <div class="sidebar-bottom">
+        <a href="../index.html">← Torna al sito pubblico</a>
+        <form method="post" action="logout.php">
+          <input type="hidden" name="csrf_token" value="{{CSRF_TOKEN}}">
+          <button type="submit">Esci dall'account <span aria-hidden="true">↗</span></button>
+        </form>
+      </div>
+    </aside>
+
+    <div class="management-main">
+      <header class="management-topbar">
+        <button class="sidebar-toggle" type="button" aria-label="Apri o chiudi il menu" aria-controls="management-sidebar" aria-expanded="false" data-sidebar-toggle>
+          <span></span><span></span><span></span>
+        </button>
+        <label class="global-search">
+          <span aria-hidden="true">⌕</span>
+          <input type="search" placeholder="Cerca in questa sezione…" aria-label="Cerca nella sezione" data-global-search>
+        </label>
+        <div class="topbar-user">
+          <span class="user-avatar" aria-hidden="true">{{USER_INITIAL}}</span>
+          <span>{{USER_NAME}}</span>
+        </div>
+      </header>
+      <main class="management-content" id="management-content" tabindex="-1">
+        <div class="management-notice" data-storage-notice role="status" hidden></div>
+        <div data-view-content data-view="{{VIEW}}"></div>
+      </main>
+      <footer class="management-footer">VELVET CATERING BAR <span>·</span> ARCHIVIO LOCALE DI QUESTO BROWSER</footer>
+    </div>
+  </div>
+  <div class="sidebar-backdrop" data-sidebar-backdrop hidden></div>
+  <dialog class="record-dialog" data-record-dialog aria-labelledby="record-dialog-title">
+    <form class="record-form" data-record-form method="dialog">
+      <div class="dialog-heading">
+        <div><p class="eyebrow">Scheda gestionale</p><h2 id="record-dialog-title"></h2></div>
+        <button class="dialog-close" type="button" aria-label="Chiudi" data-dialog-close>×</button>
+      </div>
+      <div class="record-fields" data-record-fields></div>
+      <div class="dialog-actions">
+        <button class="management-button secondary" type="button" data-dialog-close>Annulla</button>
+        <button class="management-button primary" type="submit">Salva scheda</button>
+      </div>
+    </form>
+  </dialog>
+  <input type="file" accept="application/json,.json" data-import-file hidden>
+</body>
+</html>

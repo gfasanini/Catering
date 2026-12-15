@@ -1,0 +1,11 @@
+services:
+  catering:
+    image: catering-gestionale:local
+    container_name: catering-gestionale
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "127.0.0.1:8000:8000"
+    environment:
+      VELVET_ADMIN_PASSWORD: ${VELVET_ADMIN_PASSWORD:?Imposta VELVET_ADMIN_PASSWORD prima di avviare il container}
